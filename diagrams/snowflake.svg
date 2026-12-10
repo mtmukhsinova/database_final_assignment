@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="488pt" height="506pt"
+ viewBox="0.00 0.00 488.08 506.08" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(5.04 501.04)">
+<title>Schema</title>
+<g id="edge1" class="edge">
+<title>dim_date&#45;&gt;fact_price</title>
+<path fill="none" stroke="#607c93" stroke-width="1.1" d="M176.64,-379.21C180.19,-371.69 183.86,-363.89 187.56,-356.06"/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="177.1,-386.68 170.59,-383.61 171.2,-382.31 177.71,-385.38 177.1,-386.68"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="173.53,-385.8 175.07,-382.54 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="178.63,-383.42 172.12,-380.35 172.73,-379.05 179.25,-382.12 178.63,-383.42"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="175.07,-382.54 176.61,-379.28 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="190.09,-350.69 196.09,-345.56 191.62,-347.44 193.16,-344.18 193.16,-344.18 193.16,-344.18 191.62,-347.44 190.23,-342.8 190.09,-350.69 190.09,-350.69"/>
+<ellipse fill="none" stroke="#607c93" stroke-width="1.1" cx="188.86" cy="-353.3" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge3" class="edge">
+<title>dim_platform&#45;&gt;fact_price</title>
+<path fill="none" stroke="#607c93" stroke-width="1.1" d="M312.73,-387.64C305.84,-377.38 298.46,-366.36 291.04,-355.29"/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="319.47,-391.23 313.49,-395.24 312.69,-394.05 318.67,-390.04 319.47,-391.23"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="316.88,-393.84 314.87,-390.85 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="317.46,-388.24 311.48,-392.25 310.68,-391.06 316.66,-387.05 317.46,-388.24"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="314.87,-390.85 312.87,-387.85 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="287.63,-350.22 286.31,-342.43 285.63,-347.23 283.62,-344.24 283.62,-344.24 283.62,-344.24 285.63,-347.23 280.93,-346.04 287.63,-350.22 287.63,-350.22"/>
+<ellipse fill="none" stroke="#607c93" stroke-width="1.1" cx="289.24" cy="-352.61" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge5" class="edge">
+<title>dim_currency&#45;&gt;fact_price</title>
+<path fill="none" stroke="#607c93" stroke-width="1.1" d="M126.55,-265C134.59,-265 142.87,-265 151.08,-265"/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="120.03,-268.6 120.03,-261.4 121.47,-261.4 121.47,-268.6 120.03,-268.6"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="119.31,-265 122.91,-265 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="123.63,-268.6 123.63,-261.4 125.07,-261.4 125.07,-268.6 123.63,-268.6"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="122.91,-265 126.51,-265 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="157.11,-265 164.31,-268.24 160.71,-265 164.31,-265 164.31,-265 164.31,-265 160.71,-265 164.31,-261.76 157.11,-265 157.11,-265"/>
+<ellipse fill="none" stroke="#607c93" stroke-width="1.1" cx="154.23" cy="-265" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge4" class="edge">
+<title>dim_language&#45;&gt;fact_price</title>
+<path fill="none" stroke="#607c93" stroke-width="1.1" d="M194.25,-165.15C195.23,-167.83 196.22,-170.58 197.23,-173.35"/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="188.56,-160.03 195.33,-157.57 195.82,-158.93 189.06,-161.38 188.56,-160.03"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="191.7,-158.13 192.93,-161.51 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="189.79,-163.41 196.56,-160.96 197.05,-162.31 190.28,-164.77 189.79,-163.41"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="192.93,-161.51 194.16,-164.89 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="199.27,-178.97 198.68,-186.84 200.5,-182.35 201.73,-185.73 201.73,-185.73 201.73,-185.73 200.5,-182.35 204.77,-184.63 199.27,-178.97 199.27,-178.97"/>
+<ellipse fill="none" stroke="#607c93" stroke-width="1.1" cx="198.29" cy="-176.26" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge2" class="edge">
+<title>dim_book&#45;&gt;fact_price</title>
+<path fill="none" stroke="#607c93" stroke-width="1.1" d="M333.73,-265C325.72,-265 317.55,-265 309.49,-265"/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="340.23,-261.4 340.23,-268.6 338.79,-268.6 338.79,-261.4 340.23,-261.4"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="340.95,-265 337.35,-265 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="336.63,-261.4 336.63,-268.6 335.19,-268.6 335.19,-261.4 336.63,-261.4"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="337.35,-265 333.75,-265 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="303.73,-265 296.53,-261.76 300.13,-265 296.53,-265 296.53,-265 296.53,-265 300.13,-265 296.53,-268.24 303.73,-265 303.73,-265"/>
+<ellipse fill="none" stroke="#607c93" stroke-width="1.1" cx="306.61" cy="-265" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge6" class="edge">
+<title>dim_genre&#45;&gt;dim_book</title>
+<path fill="none" stroke="#607c93" stroke-width="1.1" d="M408.5,-210.52C408.5,-210.67 408.5,-210.82 408.5,-210.98"/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="404.9,-201.79 412.1,-201.79 412.1,-203.23 404.9,-203.23 404.9,-201.79"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="408.5,-201.07 408.5,-204.67 "/>
+<ellipse fill="none" stroke="#607c93" stroke-width="1.1" cx="408.5" cy="-207.55" rx="2.88" ry="2.88"/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="408.5,-210.65 405.26,-217.85 408.5,-214.25 408.5,-217.85 408.5,-217.85 408.5,-217.85 408.5,-214.25 411.74,-217.85 408.5,-210.65 408.5,-210.65"/>
+<ellipse fill="none" stroke="#607c93" stroke-width="1.1" cx="408.5" cy="-207.77" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge7" class="edge">
+<title>dim_genre_group&#45;&gt;dim_genre</title>
+<path fill="none" stroke="#607c93" stroke-width="1.1" d="M408.5,-85.75C408.5,-88.37 408.5,-91.03 408.5,-93.69"/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="404.9,-78.97 412.1,-78.97 412.1,-80.41 404.9,-80.41 404.9,-78.97"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="408.5,-78.25 408.5,-81.85 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="404.9,-82.57 412.1,-82.57 412.1,-84.01 404.9,-84.01 404.9,-82.57"/>
+<polyline fill="none" stroke="#607c93" stroke-width="1.1" points="408.5,-81.85 408.5,-85.45 "/>
+<polygon fill="#607c93" stroke="#607c93" stroke-width="1.1" points="408.5,-99.78 405.26,-106.98 408.5,-103.38 408.5,-106.98 408.5,-106.98 408.5,-106.98 408.5,-103.38 411.74,-106.98 408.5,-99.78 408.5,-99.78"/>
+<ellipse fill="none" stroke="#607c93" stroke-width="1.1" cx="408.5" cy="-96.9" rx="2.88" ry="2.88"/>
+</g>
+<g id="node1" class="node">
+<title>dim_date</title>
+<polygon fill="white" stroke="transparent" points="88,-386 88,-496 207,-496 207,-386 88,-386"/>
+<polygon fill="#00675f" stroke="transparent" points="89.5,-471 89.5,-495 206.5,-495 206.5,-471 89.5,-471"/>
+<text text-anchor="start" x="94.5" y="-480.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00" fill="white">dim_date</text>
+<polygon fill="#edf8f5" stroke="transparent" points="89.5,-451 89.5,-471 206.5,-471 206.5,-451 89.5,-451"/>
+<text text-anchor="start" x="93.5" y="-458.2" font-family="DejaVu Sans" font-size="11.00" fill="#00675f">Дата начала цены</text>
+<text text-anchor="start" x="92.5" y="-441.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f">PK</text>
+<text text-anchor="start" x="142.5" y="-440.8" font-family="DejaVu Sans Mono" font-size="9.00">full_date</text>
+<text text-anchor="start" x="92.5" y="-425.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f"> </text>
+<text text-anchor="start" x="142.5" y="-424.8" font-family="DejaVu Sans Mono" font-size="9.00">year_no</text>
+<text text-anchor="start" x="92.5" y="-409.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f"> </text>
+<text text-anchor="start" x="142.5" y="-408.8" font-family="DejaVu Sans Mono" font-size="9.00">quarter_no</text>
+<text text-anchor="start" x="92.5" y="-393.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f"> </text>
+<text text-anchor="start" x="142.5" y="-392.8" font-family="DejaVu Sans Mono" font-size="9.00">month_no</text>
+<polygon fill="none" stroke="#00675f" points="88,-386 88,-496 207,-496 207,-386 88,-386"/>
+</g>
+<g id="node2" class="node">
+<title>dim_platform</title>
+<polygon fill="white" stroke="transparent" points="293.5,-394 293.5,-488 403.5,-488 403.5,-394 293.5,-394"/>
+<polygon fill="#00675f" stroke="transparent" points="294.5,-463 294.5,-487 402.5,-487 402.5,-463 294.5,-463"/>
+<text text-anchor="start" x="299.5" y="-472.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00" fill="white">dim_platform</text>
+<polygon fill="#edf8f5" stroke="transparent" points="294.5,-443 294.5,-463 402.5,-463 402.5,-443 294.5,-443"/>
+<text text-anchor="start" x="298.5" y="-450.2" font-family="DejaVu Sans" font-size="11.00" fill="#00675f">Площадка</text>
+<text text-anchor="start" x="297.5" y="-433.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f">PK</text>
+<text text-anchor="start" x="340.5" y="-432.8" font-family="DejaVu Sans Mono" font-size="9.00">platform_id</text>
+<text text-anchor="start" x="297.5" y="-417.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f"> </text>
+<text text-anchor="start" x="340.5" y="-416.8" font-family="DejaVu Sans Mono" font-size="9.00">name</text>
+<text text-anchor="start" x="297.5" y="-401.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f"> </text>
+<text text-anchor="start" x="340.5" y="-400.8" font-family="DejaVu Sans Mono" font-size="9.00">type_name</text>
+<polygon fill="none" stroke="#00675f" points="293.5,-394 293.5,-488 403.5,-488 403.5,-394 293.5,-394"/>
+</g>
+<g id="node3" class="node">
+<title>dim_currency</title>
+<polygon fill="white" stroke="transparent" points="0,-218 0,-312 119,-312 119,-218 0,-218"/>
+<polygon fill="#00675f" stroke="transparent" points="1.5,-287 1.5,-311 118.5,-311 118.5,-287 1.5,-287"/>
+<text text-anchor="start" x="6.5" y="-296.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00" fill="white">dim_currency</text>
+<polygon fill="#edf8f5" stroke="transparent" points="1.5,-267 1.5,-287 118.5,-287 118.5,-267 1.5,-267"/>
+<text text-anchor="start" x="5.5" y="-274.2" font-family="DejaVu Sans" font-size="11.00" fill="#00675f">Валюта</text>
+<text text-anchor="start" x="4.5" y="-257.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f">PK</text>
+<text text-anchor="start" x="46.5" y="-256.8" font-family="DejaVu Sans Mono" font-size="9.00">currency_code</text>
+<text text-anchor="start" x="4.5" y="-241.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f">UQ</text>
+<text text-anchor="start" x="46.5" y="-240.8" font-family="DejaVu Sans Mono" font-size="9.00">alpha3</text>
+<text text-anchor="start" x="4.5" y="-225.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f"> </text>
+<text text-anchor="start" x="46.5" y="-224.8" font-family="DejaVu Sans Mono" font-size="9.00">name</text>
+<polygon fill="none" stroke="#00675f" points="0,-218 0,-312 119,-312 119,-218 0,-218"/>
+</g>
+<g id="node4" class="node">
+<title>fact_price</title>
+<polygon fill="white" stroke="transparent" points="164.5,-186 164.5,-344 296.5,-344 296.5,-186 164.5,-186"/>
+<polygon fill="#284866" stroke="transparent" points="165.5,-319 165.5,-343 295.5,-343 295.5,-319 165.5,-319"/>
+<text text-anchor="start" x="170.5" y="-328.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00" fill="white">fact_price</text>
+<polygon fill="#edf3f8" stroke="transparent" points="165.5,-299 165.5,-319 295.5,-319 295.5,-299 165.5,-299"/>
+<text text-anchor="start" x="169.5" y="-306.2" font-family="DejaVu Sans" font-size="11.00" fill="#284866">Установленная цена</text>
+<text text-anchor="start" x="168.5" y="-289.1" font-family="DejaVu Sans" font-size="8.00" fill="#284866">PK</text>
+<text text-anchor="start" x="214.5" y="-288.8" font-family="DejaVu Sans Mono" font-size="9.00">publication_id</text>
+<text text-anchor="start" x="168.5" y="-273.1" font-family="DejaVu Sans" font-size="8.00" fill="#284866">PK/FK</text>
+<text text-anchor="start" x="214.5" y="-272.8" font-family="DejaVu Sans Mono" font-size="9.00">full_date</text>
+<text text-anchor="start" x="168.5" y="-257.1" font-family="DejaVu Sans" font-size="8.00" fill="#284866">FK</text>
+<text text-anchor="start" x="214.5" y="-256.8" font-family="DejaVu Sans Mono" font-size="9.00">book_id</text>
+<text text-anchor="start" x="168.5" y="-241.1" font-family="DejaVu Sans" font-size="8.00" fill="#284866">FK</text>
+<text text-anchor="start" x="214.5" y="-240.8" font-family="DejaVu Sans Mono" font-size="9.00">platform_id</text>
+<text text-anchor="start" x="168.5" y="-225.1" font-family="DejaVu Sans" font-size="8.00" fill="#284866">FK</text>
+<text text-anchor="start" x="214.5" y="-224.8" font-family="DejaVu Sans Mono" font-size="9.00">language_code</text>
+<text text-anchor="start" x="168.5" y="-209.1" font-family="DejaVu Sans" font-size="8.00" fill="#284866">FK</text>
+<text text-anchor="start" x="214.5" y="-208.8" font-family="DejaVu Sans Mono" font-size="9.00">currency_code</text>
+<text text-anchor="start" x="168.5" y="-193.1" font-family="DejaVu Sans" font-size="8.00" fill="#284866"> </text>
+<text text-anchor="start" x="214.5" y="-192.8" font-family="DejaVu Sans Mono" font-size="9.00">price</text>
+<polygon fill="none" stroke="#284866" points="164.5,-186 164.5,-344 296.5,-344 296.5,-186 164.5,-186"/>
+</g>
+<g id="node5" class="node">
+<title>dim_language</title>
+<polygon fill="white" stroke="transparent" points="118,-80 118,-158 237,-158 237,-80 118,-80"/>
+<polygon fill="#00675f" stroke="transparent" points="119.5,-133 119.5,-157 236.5,-157 236.5,-133 119.5,-133"/>
+<text text-anchor="start" x="124.5" y="-142.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00" fill="white">dim_language</text>
+<polygon fill="#edf8f5" stroke="transparent" points="119.5,-113 119.5,-133 236.5,-133 236.5,-113 119.5,-113"/>
+<text text-anchor="start" x="123.5" y="-120.2" font-family="DejaVu Sans" font-size="11.00" fill="#00675f">Язык публикации</text>
+<text text-anchor="start" x="122.5" y="-103.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f">PK</text>
+<text text-anchor="start" x="164.5" y="-102.8" font-family="DejaVu Sans Mono" font-size="9.00">language_code</text>
+<text text-anchor="start" x="122.5" y="-87.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f"> </text>
+<text text-anchor="start" x="164.5" y="-86.8" font-family="DejaVu Sans Mono" font-size="9.00">name</text>
+<polygon fill="none" stroke="#00675f" points="118,-80 118,-158 237,-158 237,-80 118,-80"/>
+</g>
+<g id="node6" class="node">
+<title>dim_book</title>
+<polygon fill="white" stroke="transparent" points="341,-218 341,-312 476,-312 476,-218 341,-218"/>
+<polygon fill="#00675f" stroke="transparent" points="342.5,-287 342.5,-311 475.5,-311 475.5,-287 342.5,-287"/>
+<text text-anchor="start" x="347.5" y="-296.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00" fill="white">dim_book</text>
+<polygon fill="#edf8f5" stroke="transparent" points="342.5,-267 342.5,-287 475.5,-287 475.5,-267 342.5,-267"/>
+<text text-anchor="start" x="346.5" y="-274.2" font-family="DejaVu Sans" font-size="11.00" fill="#00675f">Книга</text>
+<text text-anchor="start" x="345.5" y="-257.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f">PK</text>
+<text text-anchor="start" x="387.5" y="-256.8" font-family="DejaVu Sans Mono" font-size="9.00">book_id</text>
+<text text-anchor="start" x="345.5" y="-241.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f"> </text>
+<text text-anchor="start" x="387.5" y="-240.8" font-family="DejaVu Sans Mono" font-size="9.00">title</text>
+<text text-anchor="start" x="345.5" y="-225.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f">FK?</text>
+<text text-anchor="start" x="387.5" y="-224.8" font-family="DejaVu Sans Mono" font-size="9.00">primary_genre_id</text>
+<polygon fill="none" stroke="#00675f" points="341,-218 341,-312 476,-312 476,-218 341,-218"/>
+</g>
+<g id="node7" class="node">
+<title>dim_genre</title>
+<polygon fill="white" stroke="transparent" points="357,-107 357,-201 460,-201 460,-107 357,-107"/>
+<polygon fill="#00675f" stroke="transparent" points="358.5,-176 358.5,-200 459.5,-200 459.5,-176 358.5,-176"/>
+<text text-anchor="start" x="363.5" y="-185.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00" fill="white">dim_genre</text>
+<polygon fill="#edf8f5" stroke="transparent" points="358.5,-156 358.5,-176 459.5,-176 459.5,-156 358.5,-156"/>
+<text text-anchor="start" x="362.5" y="-163.2" font-family="DejaVu Sans" font-size="11.00" fill="#00675f">Основной жанр</text>
+<text text-anchor="start" x="361.5" y="-146.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f">PK</text>
+<text text-anchor="start" x="408.5" y="-145.8" font-family="DejaVu Sans Mono" font-size="9.00">genre_id</text>
+<text text-anchor="start" x="361.5" y="-130.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f">FK</text>
+<text text-anchor="start" x="408.5" y="-129.8" font-family="DejaVu Sans Mono" font-size="9.00">group_id</text>
+<text text-anchor="start" x="361.5" y="-114.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f"> </text>
+<text text-anchor="start" x="408.5" y="-113.8" font-family="DejaVu Sans Mono" font-size="9.00">name</text>
+<polygon fill="none" stroke="#00675f" points="357,-107 357,-201 460,-201 460,-107 357,-107"/>
+</g>
+<g id="node8" class="node">
+<title>dim_genre_group</title>
+<polygon fill="white" stroke="transparent" points="339,0 339,-78 478,-78 478,0 339,0"/>
+<polygon fill="#00675f" stroke="transparent" points="340.5,-53 340.5,-77 477.5,-77 477.5,-53 340.5,-53"/>
+<text text-anchor="start" x="345.5" y="-62.6" font-family="DejaVu Sans" font-weight="bold" font-size="13.00" fill="white">dim_genre_group</text>
+<polygon fill="#edf8f5" stroke="transparent" points="340.5,-33 340.5,-53 477.5,-53 477.5,-33 340.5,-33"/>
+<text text-anchor="start" x="344.5" y="-40.2" font-family="DejaVu Sans" font-size="11.00" fill="#00675f">Группа жанров</text>
+<text text-anchor="start" x="343.5" y="-23.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f">PK</text>
+<text text-anchor="start" x="408.5" y="-22.8" font-family="DejaVu Sans Mono" font-size="9.00">group_id</text>
+<text text-anchor="start" x="343.5" y="-7.1" font-family="DejaVu Sans" font-size="8.00" fill="#00675f"> </text>
+<text text-anchor="start" x="408.5" y="-6.8" font-family="DejaVu Sans Mono" font-size="9.00">name</text>
+<polygon fill="none" stroke="#00675f" points="339,0 339,-78 478,-78 478,0 339,0"/>
+</g>
+</g>
+</svg>

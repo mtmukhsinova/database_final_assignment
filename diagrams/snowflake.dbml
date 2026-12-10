@@ -1,0 +1,55 @@
+Table dim_genre_group {
+  group_id integer [pk]
+  name varchar(100) [not null]
+}
+
+Table dim_genre {
+  genre_id integer [pk]
+  group_id integer [not null, ref: > dim_genre_group.group_id]
+  name varchar(100) [not null]
+}
+
+Table dim_book {
+  book_id integer [pk]
+  title varchar(255) [not null]
+  primary_genre_id integer [ref: > dim_genre.genre_id]
+}
+
+Table dim_platform {
+  platform_id integer [pk]
+  name varchar(100) [not null]
+  type_name varchar(100) [not null]
+}
+
+Table dim_language {
+  language_code varchar(2) [pk]
+  name varchar(100) [not null]
+}
+
+Table dim_currency {
+  currency_code varchar(3) [pk]
+  alpha3 varchar(3) [not null, unique]
+  name varchar(100) [not null]
+}
+
+Table dim_date {
+  full_date date [pk]
+  year_no integer [not null]
+  quarter_no integer [not null]
+  month_no integer [not null]
+}
+
+Table fact_price {
+  publication_id integer [not null]
+  full_date date [not null, ref: > dim_date.full_date]
+  book_id integer [not null, ref: > dim_book.book_id]
+  platform_id integer [not null, ref: > dim_platform.platform_id]
+  language_code varchar(2) [not null, ref: > dim_language.language_code]
+  currency_code varchar(3) [not null, ref: > dim_currency.currency_code]
+  price numeric(12,2) [not null]
+
+  indexes {
+    (publication_id, full_date) [pk]
+  }
+  Note: 'Одна строка соответствует одной цене публикации с указанной даты.'
+}

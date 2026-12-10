@@ -1,0 +1,44 @@
+Число действующих публикаций и средняя цена по площадкам
+PostgreSQL 17.12, 47 строк во всех таблицах схемы, после ANALYZE.
+
+Sort  (cost=3.60..3.61 rows=1 width=62) (actual time=0.092..0.094 rows=1 loops=1)
+  Sort Key: (count(*)) DESC, pl.platform_id
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=9
+  ->  Nested Loop  (cost=2.49..3.59 rows=1 width=62) (actual time=0.086..0.089 rows=1 loops=1)
+        Join Filter: (pl.platform_id = p.platform_id)
+        Buffers: shared hit=9
+        ->  GroupAggregate  (cost=2.49..2.52 rows=1 width=44) (actual time=0.083..0.085 rows=1 loops=1)
+              Group Key: p.platform_id
+              Filter: (count(*) >= 2)
+              Rows Removed by Filter: 1
+              Buffers: shared hit=8
+              ->  Sort  (cost=2.49..2.49 rows=1 width=9) (actual time=0.075..0.076 rows=3 loops=1)
+                    Sort Key: p.platform_id
+                    Sort Method: quicksort  Memory: 25kB
+                    Buffers: shared hit=8
+                    ->  Hash Join  (cost=1.20..2.48 rows=1 width=9) (actual time=0.063..0.072 rows=3 loops=1)
+                          Hash Cond: ((p.publication_id = h.publication_id) AND ((SubPlan 1) = h.valid_from))
+                          Buffers: shared hit=8
+                          ->  Seq Scan on publication p  (cost=0.00..1.09 rows=3 width=12) (actual time=0.006..0.008 rows=3 loops=1)
+                                Filter: ((published_on <= '2026-10-27'::date) AND ((removed_on IS NULL) OR (removed_on > '2026-10-27'::date)) AND ((currency_code)::text = '643'::text))
+                                Rows Removed by Filter: 2
+                                Buffers: shared hit=1
+                          ->  Hash  (cost=1.08..1.08 rows=8 width=13) (actual time=0.005..0.005 rows=8 loops=1)
+                                Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                Buffers: shared hit=1
+                                ->  Seq Scan on price_history h  (cost=0.00..1.08 rows=8 width=13) (actual time=0.002..0.002 rows=8 loops=1)
+                                      Buffers: shared hit=1
+                          SubPlan 1
+                            ->  Aggregate  (cost=1.14..1.15 rows=1 width=4) (actual time=0.002..0.002 rows=1 loops=6)
+                                  Buffers: shared hit=6
+                                  ->  Seq Scan on price_history h2  (cost=0.00..1.14 rows=1 width=4) (actual time=0.001..0.001 rows=2 loops=6)
+                                        Filter: ((valid_from >= p.published_on) AND (valid_from <= '2026-10-27'::date) AND (publication_id = p.publication_id))
+                                        Rows Removed by Filter: 6
+                                        Buffers: shared hit=6
+        ->  Seq Scan on platform pl  (cost=0.00..1.03 rows=3 width=22) (actual time=0.002..0.002 rows=1 loops=1)
+              Buffers: shared hit=1
+Planning:
+  Buffers: shared hit=103
+Planning Time: 0.381 ms
+Execution Time: 0.132 ms
